@@ -6,7 +6,7 @@ A web-based **Human Resource Information System (HRIS)** built for **FORTIS GROU
 
 ## 📸 Screenshot
 
-![HRIS Employee Dashboard](hris-dashboard.jpg)
+![HRIS Employee Dashboard](HRIS.jpg)
 
 > Employee Dashboard – monthly attendance calendar showing Present, Late, Early Out, Absent, Weekend and Holiday status with check-in / check-out times.
 
@@ -98,39 +98,10 @@ I implemented this project, including:
 
 ---
 
-## 🛠️ Tech Stack
 
-> Update this section with your actual technologies.
 
-- **Frontend:** (e.g. HTML, CSS, JavaScript / React / Angular)
-- **Backend:** (e.g. .NET / Node.js / PHP / Laravel)
-- **Database:** (e.g. SQL Server / MySQL / PostgreSQL)
 
----
 
-## 🚀 Getting Started
-
-```bash
-# Clone the repository
-git clone https://github.com/<your-username>/<repo-name>.git
-
-# Go to the project folder
-cd <repo-name>
-
-# Install dependencies and run (update for your stack)
-```
-
----
-
-## 📷 How to add the image
-
-1. Save your screenshot as `hris-dashboard.jpg`.
-2. Put it in the same folder as this `README.md` (or in an `images/` folder and change the path to `images/hris-dashboard.jpg`).
-3. Commit and push.
-
----
-
-## 📄 License
 
 This project was developed for FORTIS GROUP. All rights reserved.
 
